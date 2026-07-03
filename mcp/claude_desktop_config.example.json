@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "college-marketplace-readonly": {
+      "command": "node",
+      "args": [
+        "R:/ecom c2c/College Marketplace UI_UX Prototype/mcp/claude-readonly-server.mjs",
+        "R:/ecom c2c/College Marketplace UI_UX Prototype"
+      ]
+    }
+  }
+}
